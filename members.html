@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!-- This website template was created by: Jatia Cameron -->
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="scripts/script.js"></script>
+    <title>Household Members and Responsibilities | Sostia</title>
+    <meta charset="utf-8">
+    <meta name="author" content="Jatia Cameron">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sostia helps household members share responsibilities, simplify household management, and work together on home maintenance.">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:wght@600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body onload="displayLastModified()">
+
+    <div id="container">
+
+        <!-- Use the header area for the website name or logo -->
+        <header>
+            <h1>Sostia</h1>
+            <a href="index.html"><img src="images/Sostia-logo.png" alt="Sostia logo"></a>
+        </header>
+
+        <!-- Use the nav area to add hyperlinks to other pages -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="maintenance.html">Maintenance Checks</a></li>
+                <li><a href="shopping.html">Shopping List</a></li>
+                <li><a href="members.html">Household Members</a></li>
+                <li><a href="resources.html">Resources Page</a></li>
+            </ul>
+        </nav>
+
+        <!-- Use the main area to add the main content of the webpage -->
+        <main>
+
+            <div id="form">
+
+                <h2>Manage Your Household Members</h2>
+
+                <p>Managing your home is easier when everyone works together! Sostia encourages household members to share responsibilities, stay organized, and contribute to the everyday needs of their home.</p>
+
+                <p>Complete the form below to identify household members and assign responsibilities based on their abilities.</p>
+
+                <form class="form-grid" action="#" method="post">
+
+                    <fieldset>
+                        <legend>Household Member Information</legend>
+
+                        <label for="fName">First Name:</label>
+                        <input type="text" name="fName" id="fName" required>
+
+                        <label for="lName">Last Name:</label>
+                        <input type="text" name="lName" id="lName" required>
+
+                        <label for="email">Email Address:</label>
+                        <input type="email" name="email" id="email">
+
+                        <label for="role">Household Role:</label>
+                        <select name="role" id="role">
+                            <option value="adult">Adult</option>
+                            <option value="teenager">Teenager</option>
+                            <option value="child">Child</option>
+                            <option value="other">Other Household Member</option>
+                        </select>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Household Responsibilities</legend>
+
+                        <p>Select the responsibilities assigned to this household member:</p>
+
+                        <label for="monthly"><input type="checkbox" name="responsibility" id="monthly" value="monthly">Monthly maintenance checks</label>
+
+                        <label for="quarterly"><input type="checkbox" name="responsibility" id="quarterly" value="quarterly">Quarterly maintenance checks</label>
+
+                        <label for="seasonal"><input type="checkbox" name="responsibility" id="seasonal" value="seasonal">Seasonal maintenance checks</label>
+
+                        <label for="yearly"><input type="checkbox" name="responsibility" id="yearly" value="yearly">Yearly maintenance checks</label>
+
+                        <label for="shopping"><input type="checkbox" name="responsibility" id="shopping" value="shopping">Household shopping</label>
+
+                        <label for="cleaning"><input type="checkbox" name="responsibility" id="cleaning" value="cleaning">Household cleaning</label>
+
+                        <label for="organization"><input type="checkbox" name="responsibility" id="organization" value="organization">Household organization</label>
+
+                    </fieldset>
+
+                    <fieldset id="membernotes">
+                        <legend>Additional Information</legend>
+
+                        <label for="notes">Special instructions or additional responsibilities:</label>
+
+                        <textarea id="notes" name="notes" rows="5" cols="35"></textarea>
+
+                    </fieldset>
+
+                    <input type="submit" id="submit" value="Add Household Member" class="btn">
+
+                    <input type="reset" id="reset" value="Reset Form" class="btn">
+
+                </form>
+
+            </div>
+
+            <section>
+
+                <h2>Working Together as a Household</h2>
+
+                <p>Everyone can contribute to maintaining an organized and well-managed home. Assign age-appropriate responsibilities and encourage household members to work together.</p>
+
+                <ul>
+                    <li>Share everyday household responsibilities.</li>
+                    <li>Work together to complete routine maintenance checks.</li>
+                    <li>Communicate when household products need replacing.</li>
+                    <li>Help keep your home safe, clean, and organized.</li>
+                </ul>
+
+                <p>Visit our <a href="maintenance.html">Maintenance Checks</a> page to review household maintenance responsibilities.</p>
+
+                <p>Visit our <a href="shopping.html">Shopping List</a> page to review the supplies your household needs.</p>
+
+                <p>Explore our <a href="resources.html">Everyday Home Resources</a> page for additional household management information.</p>
+
+            </section>
+
+        </main>
+
+        <!-- Use the footer area to add webpage footer content -->
+        <footer>
+            <p>&copy; Copyright 2026. All Rights Reserved.</p>
+            <p>Contact Us: <a href="mailto:admin@Sostia.com">admin@Sostia.com</a></p>
+            <p>Due Date: December 1, 2026</p>
+
+            <div id="lastModified"></div>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<!-- This website template was created by: Jatia Cameron -->
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="scripts/script.js"></script>
+    <title>Household Shopping List | Sostia</title>
+    <meta charset="utf-8">
+    <meta name="author" content="Jatia Cameron">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sostia provides household shopping lists to simplify household management, organize household supplies, and prepare for home maintenance.">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:wght@600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body onload="displayLastModified()">
+
+    <div id="container">
+
+        <!-- Use the header area for the website name or logo -->
+        <header>
+            <h1>Sostia</h1>
+            <a href="index.html"><img src="images/Sostia-logo.png" alt="Sostia logo"></a>
+        </header>
+
+        <!-- Use the nav area to add hyperlinks to other pages -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="maintenance.html">Maintenance Checks</a></li>
+                <li><a href="shopping.html">Shopping List</a></li>
+                <li><a href="members.html">Household Members</a></li>
+                <li><a href="resources.html">Resources Page</a></li>
+            </ul>
+        </nav>
+
+        <!-- Use the main area to add the main content of the webpage -->
+        <main>
+
+            <div id="form">
+
+                <h2>Household Shopping List</h2>
+
+                <p>Keep track of the household products and maintenance supplies you need with Sostia! Use the shopping list below to stay organized and check off items as you purchase them.</p>
+
+                <p>Not sure what maintenance supplies you need? Visit our <a href="maintenance.html">Maintenance Checks</a> page to review your household maintenance tasks.</p>
+
+                <form class="form-grid">
+
+                    <fieldset>
+                        <legend>Home Maintenance Supplies</legend>
+
+                        <p>Supplies needed to complete routine maintenance checks:</p>
+
+                        <label for="airfilter"><input type="checkbox" name="shopping" id="airfilter" value="airfilter">HVAC air filters</label>
+
+                        <label for="smokebatteries"><input type="checkbox" name="shopping" id="smokebatteries" value="smokebatteries">Smoke detector batteries</label>
+
+                        <label for="carbonbatteries"><input type="checkbox" name="shopping" id="carbonbatteries" value="carbonbatteries">Carbon monoxide detector batteries</label>
+
+                        <label for="caulk"><input type="checkbox" name="shopping" id="caulk" value="caulk">Bathroom caulk</label>
+
+                        <label for="lightbulbs"><input type="checkbox" name="shopping" id="lightbulbs" value="lightbulbs">Replacement light bulbs</label>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Cleaning Supplies</legend>
+
+                        <p>Products needed to keep your home clean:</p>
+
+                        <label for="cleaner"><input type="checkbox" name="shopping" id="cleaner" value="cleaner">All-purpose cleaner</label>
+
+                        <label for="wipes"><input type="checkbox" name="shopping" id="wipes" value="wipes">Disinfectant wipes</label>
+
+                        <label for="dishsoap"><input type="checkbox" name="shopping" id="dishsoap" value="dishsoap">Dishwashing liquid</label>
+
+                        <label for="detergent"><input type="checkbox" name="shopping" id="detergent" value="detergent">Laundry detergent</label>
+
+                        <label for="glasscleaner"><input type="checkbox" name="shopping" id="glasscleaner" value="glasscleaner">Glass cleaner</label>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Everyday Household Products</legend>
+
+                        <p>Products needed for everyday household use:</p>
+
+                        <label for="papertowels"><input type="checkbox" name="shopping" id="papertowels" value="papertowels">Paper towels</label>
+
+                        <label for="toiletpaper"><input type="checkbox" name="shopping" id="toiletpaper" value="toiletpaper">Toilet paper</label>
+
+                        <label for="trashbags"><input type="checkbox" name="shopping" id="trashbags" value="trashbags">Trash bags</label>
+
+                        <label for="handsoap"><input type="checkbox" name="shopping" id="handsoap" value="handsoap">Hand soap</label>
+
+                        <label for="sponges"><input type="checkbox" name="shopping" id="sponges" value="sponges">Sponges</label>
+
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Seasonal Maintenance Supplies</legend>
+
+                        <p>Supplies needed to prepare your home for seasonal changes:</p>
+
+                        <label for="weatherstripping"><input type="checkbox" name="shopping" id="weatherstripping" value="weatherstripping">Weatherstripping</label>
+
+                        <label for="faucetcovers"><input type="checkbox" name="shopping" id="faucetcovers" value="faucetcovers">Outdoor faucet covers</label>
+
+                        <label for="guttersupplies"><input type="checkbox" name="shopping" id="guttersupplies" value="guttersupplies">Gutter cleaning supplies</label>
+
+                        <label for="batteries"><input type="checkbox" name="shopping" id="batteries" value="batteries">Emergency batteries</label>
+
+                        <label for="flashlights"><input type="checkbox" name="shopping" id="flashlights" value="flashlights">Flashlights</label>
+
+                    </fieldset>
+
+                    <fieldset id="additionalitems">
+                        <legend>Additional Shopping Items</legend>
+
+                        <label for="items">List any additional supplies needed for your household:</label>
+
+                        <textarea id="items" name="items" rows="5" cols="35"></textarea>
+
+                    </fieldset>
+
+                    <input type="reset" id="reset" value="Reset Shopping List" class="btn">
+
+                </form>
+
+            </div>
+
+            <p>Work together with your household members to make sure your home has everything it needs.</p>
+
+            <p>Visit our <a href="maintenance.html">Maintenance Checks</a> page to review your routine maintenance tasks.</p>
+
+        </main>
+		<p>Share shopping responsibilities with your family by visiting our <a href="members.html">Household Members</a> page.</p>
+
+        <!-- Use the footer area to add webpage footer content -->
+        <footer>
+            <p>&copy; Copyright 2026. All Rights Reserved.</p>
+            <p>Contact Us: <a href="mailto:admin@Sostia.com">admin@Sostia.com</a></p>
+            <p>Due Date: December 1, 2026</p>
+
+            <div id="lastModified"></div>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>
